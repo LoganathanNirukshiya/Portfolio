@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import Logo from "../assets/NN.png"
-import { FaLinkedin, FaGithub, FaEnvelope } from 'react-icons/fa';
+import { FaLinkedin, FaGithub, FaEnvelope, FaCode } from 'react-icons/fa';
+
 
 const Footer = () => {
     const currentYear = new Date().getFullYear();
@@ -71,7 +72,7 @@ const Footer = () => {
                         <h3 className="text-white font-semibold mb-4">Contact</h3>
                         <div className="space-y-2 text-gray-400">
                             <p>lnirukshi30@gmail.com</p>
-                            <p>Wellawatta,Colombo, Sri Lanka</p>
+                            <p>Jaffna, Sri Lanka</p>
 
                         </div>
                     </div>

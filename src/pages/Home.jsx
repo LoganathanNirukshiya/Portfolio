@@ -133,11 +133,6 @@ export default function Home() {
                         <p className="text-gray-300 text-lg leading-relaxed font-light tracking-wide">
                             QA professional with hands-on experience in software testing, seeking an Associate QA Engineer position. Possessing hands on experience on manual testing including functional, regression, smoke, regression test suite update, test case design, defect reporting within an agile environment. Currently developing automation skill & AI assisted testing. Eager to contribute, take on new challenges & continuously grow in QA.                        </p>
 
-                        <div className="flex gap-4">
-                            <a href="C:\Users\lniru\Downloads\NL-Portfolio\public\Nirukshiya_QA.pdf" download className="text-blue-400 hover:text-blue-300 font-semibold flex items-center gap-2">
-                                Download Resume
-                            </a>
-                        </div>
 
                     </div>
                     <div className="bg-gray-800 rounded-2xl p-8">
