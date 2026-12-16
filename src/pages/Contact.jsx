@@ -125,7 +125,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <h3 className="text-white font-semibold">Location</h3>
-                                    <p className="text-gray-400">Wellawatta, Colombo, Sri Lanka</p>
+                                    <p className="text-gray-400">Jaffna,Sri Lanka</p>
                                 </div>
                             </div>
                         </div>

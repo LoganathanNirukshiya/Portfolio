@@ -7,8 +7,8 @@ const Education = () => {
             id: 1,
             degree: "Bachelor of Science in Information Systems",
             institution: "University of Colombo School of Computing (UCSC)",
-            period: "2022 - Present",
-            gpa: "3.28/4.0",
+            period: "2023 - 2026",
+            gpa: "3.3/4.0",
             description: "",
             courses: ["Software Quality Assurance", "Database Systems", "Data Structures & Algorithms", "RAD(java)", "Operating Systems"],
             achievements: [

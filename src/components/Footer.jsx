@@ -9,6 +9,7 @@ const Footer = () => {
     const footerLinks = [
         { label: 'Home', path: '/' },
         { label: 'Projects', path: '/projects' },
+        { label: 'Work Experience', path: '/work_experience', icon: <FaCode /> },
         { label: 'Education', path: '/education' },
         { label: 'Exploring', path: '/learning' },
         { label: 'Contact', path: '/contact' },

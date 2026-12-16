@@ -6,6 +6,7 @@ import { FaHome, FaCode, FaGraduationCap, FaBook, FaEnvelope } from 'react-icons
 
 const navItems = [
     { label: 'Home', path: '/', icon: <FaHome /> },
+    { label: 'Work Experience', path: '/work_experience', icon: <FaCode /> },
     { label: 'Projects', path: '/projects', icon: <FaCode /> },
     { label: 'Education', path: '/education', icon: <FaGraduationCap /> },
     { label: 'Exploring', path: '/learning', icon: <FaBook /> },

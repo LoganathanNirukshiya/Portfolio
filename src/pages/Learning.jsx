@@ -4,6 +4,8 @@ import { FaAward, FaExternalLinkAlt } from 'react-icons/fa';
 
 export default function Certificates() {
     const certificates = [
+        { title: "ISTQB Certified Tester Foundation Level (CTFL)", org: "ISTQB", link: "https://drive.google.com/file/d/1ObeAwk9TcBoSx_Rz2Ax0d11h0JDMALQo/view?usp=sharing", color: "from-blue-500 to-cyan-500" },
+
         {
             title: "Software Testing Foundation: Testing Preparation",
             org: "Foundation",
@@ -13,7 +15,7 @@ export default function Certificates() {
         {
             title: "Postman API Test Path",
             org: "Postman",
-        
+
             link: "https://drive.google.com/file/d/1NVZio-9DfQVw28x3BS7CfvEzLmJ0uMDb/view",
             color: "from-yellow-500 to-orange-500"
         },
@@ -27,7 +29,7 @@ export default function Certificates() {
         {
             title: "Java (HackerRank)",
             org: "HackerRank",
-    
+
             link: "https://www.hackerrank.com/certificates/d666e7e1c949",
             color: "from-green-500 to-emerald-500"
         },
@@ -41,14 +43,14 @@ export default function Certificates() {
         {
             title: "JavaScript",
             org: "SoloLearn",
-        
+
             link: "https://drive.google.com/file/d/1NXlpp7koIWJemVxNW3J0DTtp_KGTQyuy/view",
             color: "from-indigo-500 to-blue-700"
         },
         {
             title: "AWS Cloud Essential Practitioner",
             org: "Amazon Web Services",
-    
+
             link: "https://drive.google.com/file/d/1U9IiyMnqqWFoHfezw8BkLM2AcyvGNTMG/view",
             color: "from-orange-500 to-yellow-600"
         },

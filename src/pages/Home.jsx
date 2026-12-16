@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom'; // ✅ Import Link
-import myImage from "../assets/NNN.png"
+import myImage from "../assets/SKP_5907.jpg";
 
 export default function Home() {
     const [displayText, setDisplayText] = useState('');
@@ -93,15 +93,14 @@ export default function Home() {
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.4 }}
                             >
-                                Information Systems Student and Aspiring QA Engineer
+                                QA Engineer | ISTQB CTFL Certified | Automation Enthusiast
                             </motion.p>
                             <motion.p className="text-xl text-gray-300 leading-relaxed font-light tracking-wide"
                                 initial={{ opacity: 0, y: 20 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.6 }}
                             >
-                                As a third-year undergraduate student in Information Systems, I am seeking an internship in Quality Assurance Engineering.
-                            </motion.p>
+                                QA professional with hands-on experience in software testing, seeking an Associate QA Engineer position. Possessing hands on experience on manual testing including functional, regression, smoke, regression test suite update, test case design, defect reporting within an agile environment. Currently developing automation skill & AI assisted testing. Eager to contribute, take on new challenges & continuously grow in QA.                            </motion.p>
                         </div>
 
                         <motion.div className="flex flex-col sm:flex-row gap-4"
@@ -110,7 +109,7 @@ export default function Home() {
                             transition={{ delay: 0.8 }}
                         >
                             {/* ✅ React Router Links */}
-                            <Link to="/projects" className="bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-200 transform hover:scale-105">
+                            <Link to="/work_experience" className="bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-200 transform hover:scale-105">
                                 View My Work
                             </Link>
                             <Link to="/contact" className="border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white px-8 py-3 rounded-lg font-semibold transition-all duration-200">
@@ -132,15 +131,14 @@ export default function Home() {
                     <div className="space-y-6">
                         <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight">About Me</h2>
                         <p className="text-gray-300 text-lg leading-relaxed font-light tracking-wide">
-                            Passionate about continuous learning, I thrive on solving challenges, collaborating in teams, and exploring how technology can improve people’s daily lives. My long-term goal is to become a versatile QA Engineer.
-                        </p>
+                            QA professional with hands-on experience in software testing, seeking an Associate QA Engineer position. Possessing hands on experience on manual testing including functional, regression, smoke, regression test suite update, test case design, defect reporting within an agile environment. Currently developing automation skill & AI assisted testing. Eager to contribute, take on new challenges & continuously grow in QA.                        </p>
 
                         <div className="flex gap-4">
                             <a href="C:\Users\lniru\Downloads\NL-Portfolio\public\Nirukshiya_QA.pdf" download className="text-blue-400 hover:text-blue-300 font-semibold flex items-center gap-2">
                                 Download Resume
                             </a>
                         </div>
-                        
+
                     </div>
                     <div className="bg-gray-800 rounded-2xl p-8">
                         <h3 className="text-2xl font-bold text-white mb-6">Skills & Technologies</h3>

@@ -9,6 +9,7 @@ import Projects from './pages/Projects';
 import Learning from './pages/Learning';
 import Education from './pages/Education';
 import Contact from './pages/Contact';
+import Work_experience from './pages/Work_experience';
 
 // Page transition component
 const PageTransition = ({ children }) => {
@@ -77,6 +78,11 @@ function App() {
               <Route path="/projects" element={
                 <PageTransition>
                   <Projects />
+                </PageTransition>
+              } />
+              <Route path="/work_experience" element={
+                <PageTransition>
+                  <Work_experience />
                 </PageTransition>
               } />
               <Route path="/learning" element={
